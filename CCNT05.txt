@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="light" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>模組一：信託產品設定（CCNT0001）</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+<style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #0F172A;
+        }
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: #0F172A;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        .gold-text { color: #D4AF37; }
+        .gold-border { border-color: #D4AF37; }
+        .gold-bg { background-color: #D4AF37; }
+        .blue-text { color: #60A5FA; }
+        
+        /* Glassmorphism Card */
+        .feature-card {
+            background: rgba(30, 41, 59, 0.7);
+            border: 1px solid rgba(71, 85, 105, 0.5);
+            border-radius: 12px;
+            padding: 20px;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        .feature-card:hover {
+            border-color: #D4AF37;
+            background: rgba(30, 41, 59, 0.9);
+            transform: translateY(-2px);
+        }
+
+        /* Icon Container */
+        .icon-box {
+            width: 48px;
+            height: 48px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+
+        /* Status Badge */
+        .status-badge {
+            font-size: 0.75rem;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+            display: inline-block;
+            margin-right: 6px;
+        }
+        
+        /* Logic Flow Visual */
+        .logic-step {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+        .logic-step::before {
+            content: '';
+            position: absolute;
+            left: 7px;
+            top: 24px;
+            bottom: -10px;
+            width: 2px;
+            background-color: #475569;
+        }
+        .logic-step:last-child::before {
+            display: none;
+        }
+        .logic-dot {
+            position: absolute;
+            left: 0;
+            top: 6px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            border: 2px solid #64748B;
+            background-color: #1E293B;
+        }
+        .logic-dot.active {
+            border-color: #D4AF37;
+            background-color: #D4AF37;
+        }
+    </style>
+</head>
+<body style="">
+<div class="slide-container">
+<!-- Header -->
+<div class="w-full px-12 pt-8 pb-4 border-b border-gray-800 flex justify-between items-center bg-gray-900 z-20">
+<div>
+<div class="flex items-center space-x-3 mb-1">
+<span class="bg-blue-900 text-blue-200 text-xs px-2 py-0.5 rounded font-mono border border-blue-700">CCNT0001</span>
+<p class="text-gray-400 text-xs tracking-widest uppercase">MODULE 01</p>
+</div>
+<h2 class="text-3xl font-bold text-white">
+                    信託產品<span class="gold-text">設定</span>
+</h2>
+</div>
+<div class="flex items-center space-x-2">
+<div class="px-4 py-2 bg-gray-800 rounded border border-gray-700 flex items-center">
+<i class="fas fa-key text-yellow-500 mr-2"></i>
+<p class="text-gray-300 text-sm">系統起點：需最先放行</p>
+</div>
+</div>
+</div>
+<!-- Main Content -->
+<div class="flex-1 w-full p-10 flex space-x-8 relative">
+<!-- Background Elements -->
+<div class="absolute top-0 right-0 w-1/3 h-full bg-gray-800 opacity-20 z-0"></div>
+<!-- Left Column: Settings Grid (2/3) -->
+<div class="w-2/3 grid grid-cols-2 gap-6 z-10">
+<!-- Card 1: Core Fields -->
+<div class="feature-card col-span-2 flex flex-row items-start space-x-6" style="position: relative; transform: translate(-2.00697px, -28.0976px);">
+<div class="icon-box bg-blue-900 text-blue-300 border border-blue-700 flex-shrink-0">
+<i class="fas fa-sliders-h"></i>
+</div>
+<div class="flex-1">
+<h3 class="text-xl font-bold text-white mb-2">核心欄位設定</h3>
+<p class="text-gray-400 text-sm mb-4">決定契約的審核流程與彈性，直接影響後續作業路徑。</p>
+<div class="flex space-x-4">
+<div class="bg-gray-800 p-3 rounded border border-gray-700 flex-1" style="padding-top: 6px; padding-bottom: 6px;">
+<p class="text-xs text-gray-500 uppercase mb-1">案件評估</p>
+<p class="text-white font-medium"><i class="fas fa-clipboard-check text-green-500 mr-2"></i>是否須預審</p>
+</div>
+<div class="bg-gray-800 p-3 rounded border border-gray-700 flex-1" style="padding-top: 6px; padding-bottom: 6px;">
+<p class="text-xs text-gray-500 uppercase mb-1">價格彈性</p>
+<p class="text-white font-medium"><i class="fas fa-handshake text-yellow-500 mr-2"></i>是否開放議價</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2: Assets & Accounting -->
+<div class="feature-card" style="position: relative; transform: translate(-1.00348px, -35.122px);">
+<div class="icon-box bg-indigo-900 text-indigo-300 border border-indigo-700">
+<i class="fas fa-wallet"></i>
+</div>
+<h3 class="text-lg font-bold text-white mb-2">資產與會計</h3>
+<ul class="space-y-2 text-sm text-gray-300">
+<li class="flex items-start">
+<i class="fas fa-check text-indigo-500 mt-1 mr-2"></i>
+<p><strong>財產分類：</strong>金錢、有價證券、不動產</p>
+</li>
+<li class="flex items-start">
+<i class="fas fa-check text-indigo-500 mt-1 mr-2"></i>
+<p><strong>運用範疇：</strong>定存、基金、股票</p>
+</li>
+<li class="flex items-start">
+<i class="fas fa-check text-indigo-500 mt-1 mr-2"></i>
+<p><strong>會計備註：</strong>金錢託一般、代收付等</p>
+</li>
+</ul>
+</div>
+<!-- Card 3: Beneficiary -->
+<div class="feature-card" style="position: relative; transform: translate(-2.00697px, -34.1185px);">
+<div class="icon-box bg-purple-900 text-purple-300 border border-purple-700">
+<i class="fas fa-users"></i>
+</div>
+<h3 class="text-lg font-bold text-white mb-2">受益人設定</h3>
+<ul class="space-y-2 text-sm text-gray-300">
+<li class="flex items-start">
+<i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+<p><strong>受益方式：</strong>完全自益 / 非完全自益</p>
+</li>
+<li class="flex items-start">
+<i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+<p><strong>本金孳息：</strong>是否區分不同受益人</p>
+</li>
+<li class="mt-2 text-xs text-gray-500 border-t border-gray-700 pt-2">
+                            例如：本金養老用，孳息給子女
+                        </li>
+</ul>
+</div>
+<!-- Card 4: Channel & Fee Linkage -->
+<div class="feature-card col-span-2" style="position: relative; transform: translate(-2.04959px, -37.6989px); padding: 20px; line-height: 1.5;">
+<div class="flex items-center mb-3" style="position: relative; transform: translate(-2.00697px, -2.00697px);">
+<div class="w-8 h-8 rounded bg-gray-700 text-gray-300 flex items-center justify-center mr-3">
+<i class="fas fa-network-wired"></i>
+</div>
+<h3 class="text-lg font-bold text-white">顧客欲申辦</h3>
+</div>
+<div class="grid grid-cols-2 gap-4" style="position: relative; transform: translate(1.35211px, 0px);">
+<div class="bg-gray-800 bg-opacity-50 p-3 rounded">
+<p class="text-gold-text text-sm font-bold mb-1" style="color: rgb(204, 204, 204);">申辦通路</p>
+<div class="flex space-x-2">
+<span class="status-badge bg-green-900 text-green-200 border border-green-700">臨櫃 (TDS)</span>
+<span class="status-badge bg-blue-900 text-blue-200 border border-blue-700">數位</span>
+</div>
+</div>
+<div class="bg-gray-800 bg-opacity-50 p-3 rounded" style="position: relative; transform: translate(-173.071px, 2.70423px); padding-right: 12px; padding-left: 12px;">
+<p class="text-gold-text text-sm font-bold mb-1" style="color: rgb(204, 204, 204);">幣別與額度區間</p>
+<p class="text-xs text-gray-400" style="position: relative; transform: translate(0px, 4.05634px);">可受理顧客的信託財產，有最低額度與最高上限。</p>
+</div><div class="bg-gray-800 bg-opacity-50 p-3 rounded" style="position: relative; transform: translate(470.534px, -86.5353px);">
+<p class="text-gold-text text-sm font-bold mb-1" style="color: rgb(204, 204, 204); position: relative; transform: translate(4.6e-06px, -1.35211px);">契約檢附文件</p>
+<p class="text-xs text-gray-400" style="position: relative; transform: translate(0px, 2.70423px);">申辦過程及完成後所需文件。</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Logic & Alert (1/3) -->
+<div class="w-1/3 flex flex-col z-10">
+<!-- Logic Flow -->
+<div class="bg-gray-900 border border-gray-700 rounded-xl p-6 mb-6 flex-1" style="position: relative; transform: translate(-3.01045px, -27.0941px);">
+<h4 class="text-white font-bold mb-4 border-b border-gray-700 pb-2">
+<i class="fas fa-shield-alt text-gold-text mr-2"></i>系統邏輯與防呆
+                    </h4>
+<div class="space-y-1">
+<div class="logic-step">
+<div class="logic-dot active"></div>
+<p class="text-white text-sm font-bold">產品設定未完成/未放行</p>
+</div>
+<div class="logic-step">
+<div class="logic-dot"></div>
+<p class="text-gray-400 text-sm">若行員嘗試操作預審/進件</p>
+</div>
+<div class="logic-step">
+<div class="logic-dot bg-red-500 border-red-700"></div>
+<div class="bg-red-900 bg-opacity-30 border border-red-800 p-3 rounded mt-1">
+<p class="text-red-300 text-xs font-bold mb-1">
+<i class="fas fa-ban mr-1"></i>&nbsp;阻擋操作
+                                </p>
+<p class="text-red-200 text-xs">系統將跳出防呆提示，無法進行後續契約流程。</p>
+</div>
+</div>
+</div>
+</div><div class="bg-gray-900 border border-gray-700 rounded-xl p-6 mb-6 flex-1" style="position: relative; transform: translate(-3.01045px, 271.723px);">
+<h4 class="text-white font-bold mb-4 border-b border-gray-700 pb-2">
+<i class="fas fa-shield-alt text-gold-text mr-2"></i>系統邏輯與防呆
+                    </h4>
+<div class="space-y-1">
+<div class="logic-step">
+<div class="logic-dot active"></div>
+<p class="text-white text-sm font-bold">產品設定未完成/未放行</p>
+</div>
+<div class="logic-step">
+<div class="logic-dot"></div>
+<p class="text-gray-400 text-sm">若行員嘗試操作預審/進件</p>
+</div>
+<div class="logic-step">
+<div class="logic-dot bg-red-500 border-red-700"></div>
+<div class="bg-red-900 bg-opacity-30 border border-red-800 p-3 rounded mt-1">
+<p class="text-red-300 text-xs font-bold mb-1">
+<i class="fas fa-ban mr-1"></i> 阻擋操作
+                                </p>
+<p class="text-red-200 text-xs">系統將跳出防呆提示，無法進行後續契約流程。</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Tip -->
+<div class="bg-yellow-900 bg-opacity-20 border border-yellow-700 rounded-xl p-5" style="position: relative; transform: translate(-1.70074px, -320.332px);">
+<div class="flex items-start">
+<i class="fas fa-lightbulb text-yellow-500 mt-1 mr-3 text-lg"></i>
+<div>
+<p class="text-yellow-100 font-bold text-sm mb-1">設定小撇步</p>
+<p class="text-yellow-200 text-xs opacity-80 leading-relaxed">
+                                「預設費用方案」將作為臨櫃作業的預帶入選項，建議設定最常用的「標準收費」，可節省前線行員操作時間。
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Page Number -->
+<div class="absolute bottom-4 right-8 text-gray-600 text-sm font-mono">
+            PAGE 05
+        </div>
+</div>
+
+</body></html>

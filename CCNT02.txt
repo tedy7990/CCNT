@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="light" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>系統核心價值：三大關注點</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+<style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: #0F172A; /* Slate 900 */
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            padding: 0;
+            overflow: hidden;
+        }
+        .gold-text {
+            color: #D4AF37;
+        }
+        .gold-border {
+            border-color: #D4AF37;
+        }
+        .gold-bg {
+            background-color: #D4AF37;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            border-color: #D4AF37;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+        }
+        .card-transition {
+            transition: all 0.3s ease-in-out;
+        }
+        /* Header Decoration */
+        .header-line {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background-color: #D4AF37;
+        }
+        .bg-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0);
+            background-size: 30px 30px;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body style="">
+<div class="slide-container">
+<div class="header-line"></div>
+<div class="bg-pattern"></div>
+<!-- Header Section -->
+<div class="relative z-10 w-full px-16 pt-12 pb-6 flex justify-between items-end border-b border-gray-700">
+<div>
+<p class="text-gray-400 text-sm tracking-widest uppercase mb-1">CCNT SYSTEM OVERVIEW</p>
+<h2 class="text-4xl font-bold text-white">
+                    系統<span class="gold-text">核心價值</span>
+</h2>
+</div>
+<div class="flex items-center space-x-2">
+<i class="fas fa-bullseye text-gray-500 text-xl"></i>
+<p class="text-gray-400 font-medium">三大關注點與防呆機制</p>
+</div>
+</div>
+<!-- Main Content -->
+<div class="relative z-10 flex-1 px-16 py-10 flex flex-col justify-between">
+<!-- Three Core Cards -->
+<div class="grid grid-cols-3 gap-8 h-80">
+<!-- Card 1: 臨櫃通路 -->
+<div class="bg-gray-800 bg-opacity-80 border border-gray-600 rounded-xl p-8 card-transition card-hover flex flex-col">
+<div class="flex items-center justify-between mb-6">
+<div class="w-12 h-12 rounded-lg bg-blue-900 flex items-center justify-center border border-blue-700">
+<i class="fas fa-users text-blue-300 text-2xl"></i>
+</div>
+<span class="text-6xl font-black text-gray-700 opacity-20">01</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-3">臨櫃通路辦理契約</h3>
+<p class="text-gray-300 text-sm leading-relaxed mb-4 flex-1">
+                        確保顧客必要資訊完備，提供清晰的流程引導。專注於第一線行員的操作體驗與合規性。
+                    </p>
+<div class="mt-auto border-t border-gray-700 pt-4">
+<div class="flex items-center text-blue-400 text-sm">
+<i class="fas fa-check mr-2"></i>
+<span>資訊完整性</span>
+</div>
+<div class="flex items-center text-blue-400 text-sm mt-1">
+<i class="fas fa-check mr-2"></i>
+<span>流程標準化</span>
+</div>
+</div>
+</div>
+<!-- Card 2: 費用方案 -->
+<div class="bg-gray-800 bg-opacity-80 border border-gray-600 rounded-xl p-8 card-transition card-hover flex flex-col relative overflow-hidden">
+<div class="absolute top-0 right-0 w-16 h-16 bg-yellow-600 transform rotate-45 translate-x-8 -translate-y-8 z-0 opacity-20"></div>
+<div class="flex items-center justify-between mb-6 relative z-10">
+<div class="w-12 h-12 rounded-lg bg-yellow-900 flex items-center justify-center border border-yellow-700">
+<i class="fas fa-coins text-yellow-400 text-2xl"></i>
+</div>
+<span class="text-6xl font-black text-gray-700 opacity-20">02</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-3">費用方案</h3>
+<p class="text-gray-300 text-sm leading-relaxed mb-4 flex-1">
+                        銀行獲利的核心引擎。支援多樣化收費模式設定，滿足不同產品策略的盈利需求。
+                    </p>
+<div class="mt-auto border-t border-gray-700 pt-4">
+<div class="flex items-center text-yellow-500 text-sm">
+<i class="fas fa-check mr-2"></i>
+<span>可配置性強</span>
+</div>
+<div class="flex items-center text-yellow-500 text-sm mt-1">
+<i class="fas fa-check mr-2"></i>
+<span>支援差異化策略</span>
+</div>
+</div>
+</div>
+<!-- Card 3: 契約條款 -->
+<div class="bg-gray-800 bg-opacity-80 border border-gray-600 rounded-xl p-8 card-transition card-hover flex flex-col">
+<div class="flex items-center justify-between mb-6">
+<div class="w-12 h-12 rounded-lg bg-indigo-900 flex items-center justify-center border border-indigo-700">
+<i class="fas fa-file-contract text-indigo-300 text-2xl"></i>
+</div>
+<span class="text-6xl font-black text-gray-700 opacity-20">03</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-3">契約條款</h3>
+<p class="text-gray-300 text-sm leading-relaxed mb-4 flex-1">
+                        保障法律嚴謹性。透過模組化管理條款，降低維護成本並確保合約內容正確無誤。
+                    </p>
+<div class="mt-auto border-t border-gray-700 pt-4">
+<div class="flex items-center text-indigo-400 text-sm">
+<i class="fas fa-check mr-2"></i>
+<span>法律合規</span>
+</div>
+<div class="flex items-center text-indigo-400 text-sm mt-1">
+<i class="fas fa-check mr-2"></i>
+<span>模組化管理</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Section: Mechanism -->
+<div class="mt-8 bg-gray-900 bg-opacity-50 border-l-4 gold-border rounded-r-lg p-6 flex items-center justify-between">
+<div class="flex-1">
+<h4 class="text-lg font-bold text-white mb-2 flex items-center">
+<i class="fas fa-shield-alt gold-text mr-3"></i>
+                        核心防呆機制：生效日期控管
+                    </h4>
+<p class="text-gray-400 text-sm">
+                        透過「生效日期」連結產品設定、契約版本與費用方案，確保在任何時間點，無論是臨櫃或數位通路，系統皆能自動判斷並提供正確、合規的辦理依據。
+                    </p>
+</div>
+<div class="ml-8 flex space-x-6">
+<div class="text-center">
+<div class="text-2xl font-bold text-white mb-1">CCNT</div>
+<div class="text-xs text-gray-500 uppercase">核心系統</div>
+</div>
+<div class="h-10 w-px bg-gray-700"></div>
+<div class="text-center">
+<div class="text-2xl font-bold text-white mb-1">DEMO</div>
+<div class="text-xs text-gray-500 uppercase">實例驗證</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Page Number -->
+<div class="absolute bottom-4 right-8 text-gray-600 text-sm font-mono">
+            PAGE 02
+        </div>
+</div>
+
+</body></html>

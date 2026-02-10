@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="light" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>信託產品規劃功能介紹</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+<style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: #0F172A; /* Slate 900 */
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 0;
+            overflow: hidden;
+        }
+        .gold-text {
+            color: #D4AF37;
+        }
+        .gold-border {
+            border-color: #D4AF37;
+        }
+        .gold-bg {
+            background-color: #D4AF37;
+        }
+        /* Geometric Background Elements */
+        .circle-bg {
+            position: absolute;
+            border-radius: 50%;
+            border: 2px solid rgba(212, 175, 55, 0.1);
+            z-index: 0;
+        }
+        .decorative-line {
+            position: absolute;
+            height: 1px;
+            background-color: rgba(212, 175, 55, 0.3);
+            z-index: 0;
+        }
+    </style>
+</head>
+<body style="">
+<div class="slide-container">
+<!-- Background Decorations -->
+<div class="circle-bg w-[800px] h-[800px] -right-40 -top-40 border-opacity-10"></div>
+<div class="circle-bg w-[600px] h-[600px] -right-10 top-10 border-opacity-20"></div>
+<div class="decorative-line w-full top-20 left-0"></div>
+<div class="decorative-line w-2/3 bottom-20 right-0"></div>
+<!-- Abstract Tech Pattern (Right Side) -->
+<div class="absolute right-20 top-1/2 transform -translate-y-1/2 opacity-10 text-white z-0">
+<i class="fas fa-network-wired text-[400px]"></i>
+</div>
+<!-- Main Content Area -->
+<div class="relative z-10 w-full h-full flex flex-col justify-center px-24">
+<!-- Logo / Brand Area -->
+<div class="absolute top-12 left-24 flex items-center space-x-3">
+<div class="w-10 h-10 gold-bg flex items-center justify-center rounded">
+<i class="fas fa-university text-gray-900 text-xl"></i>
+</div>
+<p class="text-white text-xl font-bold tracking-widest uppercase">TRUST SYSTEM</p>
+</div>
+<!-- Title Section -->
+<div class="mt-10 mb-12 border-l-8 gold-border pl-10">
+<p class="text-gray-400 text-2xl font-light mb-2 tracking-wider">CCNT 信託產品管理</p>
+<h1 class="text-7xl font-black text-white leading-tight mb-6">
+                    信託產品<br>
+<span class="gold-text">規劃功能</span>介紹
+                </h1>
+<p class="text-xl text-gray-300 max-w-2xl leading-relaxed">
+                    以模組化架構實現高效規劃與嚴謹控管，確保合規並提升產品上架效率。
+                </p>
+</div>
+<!-- Info Cards Grid -->
+<div class="grid grid-cols-2 gap-8 w-3/4">
+<!-- Target Audience -->
+<div class="bg-gray-800 bg-opacity-60 backdrop-filter backdrop-blur-sm p-6 rounded-lg border border-gray-700">
+<div class="flex items-center mb-3">
+<i class="fas fa-users gold-text text-xl mr-3"></i>
+<p class="text-gray-300 text-sm uppercase tracking-wider font-bold">目標受眾</p>
+</div>
+<p class="text-white text-lg font-medium">信託部行員、具開發經驗IT人員</p>
+</div>
+<!-- Roles -->
+<div class="bg-gray-800 bg-opacity-60 backdrop-filter backdrop-blur-sm p-6 rounded-lg border border-gray-700">
+<div class="flex items-center mb-3">
+<i class="fas fa-user-shield gold-text text-xl mr-3"></i>
+<p class="text-gray-300 text-sm uppercase tracking-wider font-bold">系統角色</p><p class="text-gray-300 text-sm uppercase tracking-wider font-bold" style="position: relative; transform: translate(170.593px, -1.00349px);">DEMO帳號</p>
+</div>
+<div class="flex flex-col space-y-1">
+<p class="text-white text-lg font-medium flex justify-between">
+<span>產品維護經辦</span>
+<span class="text-gray-400 text-sm bg-gray-900 px-2 py-1 rounded">taiyuanTOP</span>
+</p>
+<p class="text-white text-lg font-medium flex justify-between border-t border-gray-700 pt-1 mt-1">
+<span>產品維護主管</span>
+<span class="text-gray-400 text-sm bg-gray-900 px-2 py-1 rounded">taiyuanTS</span>
+</p>
+</div>
+</div>
+</div>
+<!-- Key Features Chips -->
+<div class="mt-10 flex space-x-4">
+<div class="px-4 py-2 rounded-full border border-gray-600 text-gray-400 text-sm flex items-center">
+<i class="fas fa-check-circle mr-2 text-green-500"></i>
+<p>生效日期管理</p>
+</div>
+<div class="px-4 py-2 rounded-full border border-gray-600 text-gray-400 text-sm flex items-center">
+<i class="fas fa-check-circle mr-2 text-green-500"></i>
+<p>臨櫃/數位通路策略</p>
+</div>
+<div class="px-4 py-2 rounded-full border border-gray-600 text-gray-400 text-sm flex items-center">
+<i class="fas fa-check-circle mr-2 text-green-500"></i>
+<p>DEMO實戰演示</p>
+</div>
+</div>
+</div>
+<!-- Date/Footer -->
+<div class="absolute bottom-8 right-12 text-right">
+<p class="text-gray-500 text-sm">2026.02.10</p>
+</div>
+</div>
+
+</body></html>
